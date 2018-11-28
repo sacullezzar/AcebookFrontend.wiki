@@ -7,11 +7,11 @@ npm install mocha chai --save-dev
 ```
 
 ```  |-- Project
-     |-- test
-     |   |-- appTest.js
-     |-- app.js
-     |-- package-lock.json
-     |-- package.json
+         |-- test
+         |   |-- appTest.js
+         |-- app.js
+         |-- package-lock.json
+         |-- package.json
 ```
 
 Project/test/appTest.js
@@ -20,22 +20,25 @@ Project/package.js
 Project/package-lock.js
 
 in appTest.js:
-```const assert = require('chai').assert
+```
+const assert = require('chai').assert
 const app = require('../app')
 ```
 
 In "app.js":
-```module.exports = {
-***code to test here***
+```
+module.exports = {
+***insert test here***
 }
 ```
 
 Example test:
 
-```describe('App', function() {
-it('says hello', function() {
-assert.equal(app.sayHello(), 'hello')
-})
+```
+describe('App', function() {
+  it('says hello', function() {
+    assert.equal(app.sayHello(), 'hello')
+  })
 })
 ```
 Use
