@@ -6,12 +6,12 @@ npm install mocha chai --save-dev
 (in package.json): 'scripts':{"test":"mocha||true"}
 ```
 
-```  '|-- Project'
-     '|-- test'
-     '|   |-- appTest.js'
-     '|-- app.js'
-     '|-- package-lock.json'
-     '|-- package.json'
+```  |-- Project
+     |-- test
+     |   |-- appTest.js
+     |-- app.js
+     |-- package-lock.json
+     |-- package.json
 ```
 
 Project/test/appTest.js
