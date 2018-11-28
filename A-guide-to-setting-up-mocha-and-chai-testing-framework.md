@@ -39,6 +39,7 @@ assert.equal(app.sayHello(), 'hello')
 })
 ```
 Use
-```npm run test
+```
+npm run test
 ```
 To run the tests (once they have been written!)
