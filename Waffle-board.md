@@ -1,0 +1,1 @@
+[This Waffle board](https://waffle.io/sacullezzar/acebook-node) was used to keep track of our progress towards our Minimum Viable Product.
