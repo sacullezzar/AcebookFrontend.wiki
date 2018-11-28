@@ -1,5 +1,7 @@
 # Test-driven Development Using React
 
+Taken from PluralSight course - link TBA
+
 ## Introducing TDD with React
 
 Create folder for project
