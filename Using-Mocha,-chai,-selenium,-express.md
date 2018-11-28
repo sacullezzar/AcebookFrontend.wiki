@@ -4,13 +4,18 @@ Set up the package in your folder
 Then testing framework set up
 
 Install the relevant packages
-```npm install --save-dev chromedriver selenium-webdriver mocha chai chai-as-promised```
+```
+npm install --save-dev chromedriver selenium-webdriver mocha chai chai-as-promised
+```
 
 Install express package
-```npm install --save express```
+```
+npm install --save express
+```
 
 Set up an `app.js` file in the root
-```const express = require('express');
+```
+const express = require('express');
 const app = express();
 
 app.get('/', (req, res) => {
@@ -40,15 +45,19 @@ app.get('/main', (req, res) => {
   `);
 });
 
-app.listen(3003, () => console.log('Example app listening on port 3003!'));```
+app.listen(3003, () => console.log('Example app listening on port 3003!'));
+```
 
 Add the following to `package.json`
 
-```"start": "node index.js",
-    "test:e2e": "mocha --timeout 20000 e2e/tests.js"```
+```
+"start": "node index.js",
+    "test:e2e": "mocha --timeout 20000 e2e/tests.js"
+```
 
 This assumes that your tests are in a e2e folder - so create that with the following example:
-```require('chromedriver');
+```
+require('chromedriver');
 const webdriver = require('selenium-webdriver');
 const { By, until } = webdriver;
 
@@ -81,7 +90,8 @@ describe('End to End Test Suite', done => {
     return expect(driver.findElement(By.id('message')).getAttribute('innerHTML'))
     .to.eventually.contain('Welcome to my page!');
   });
-});```
+});
+```
 
 
 Run this by:
