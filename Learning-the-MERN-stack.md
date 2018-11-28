@@ -1,4 +1,3 @@
-# Learning the MERN stack
 Here is a step by step guide on building a App using the MERN stack. I follow a tutorial by Travesty Media that teaches how to learn the MERN stack.
 
 ## What does the MERN stack consist of?
