@@ -6,8 +6,6 @@ https://nodejs.org/api/assert.html
 
 https://hackernoon.com/a-crash-course-on-testing-with-node-js-6c7428d3da02
 
-https://www.youtube.com/watch?v=MLTRHc5dk6s
-
 https://cuneyt.aliustaoglu.biz/en/end-to-end-javascript-testing-with-selenium-mocha-chai/
 
 ## Testing with Mocha etc
